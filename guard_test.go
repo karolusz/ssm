@@ -5,8 +5,8 @@ import (
 	"testing"
 )
 
-func okGuard(e testEntity) error     { return nil }
-func failGuard(e testEntity) error   { return errors.New("fail") }
+func okGuard(e testEntity) error   { return nil }
+func failGuard(e testEntity) error { return errors.New("fail") }
 func failWith(msg string) Guard[testEntity] {
 	return func(e testEntity) error { return errors.New(msg) }
 }
