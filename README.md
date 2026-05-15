@@ -1,5 +1,8 @@
 # ssm - Simple State Machine for Go
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/karolusz/ssm.svg)](https://pkg.go.dev/github.com/karolusz/ssm)
+[![Go Report Card](https://goreportcard.com/badge/github.com/karolusz/ssm)](https://goreportcard.com/report/github.com/karolusz/ssm)
+
 A minimal, generic state machine library for Go. Zero dependencies. Two type-safe modes: simple transitions and event-driven.
 
 SSM is a **decision engine, not an execution engine**. It validates whether a transition is legal and reports what would happen. It does not mutate your entities or execute side effects — that's the caller's responsibility.
